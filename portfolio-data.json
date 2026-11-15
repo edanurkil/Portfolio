@@ -1,0 +1,116 @@
+{
+  "name": "Edanur Kıl",
+  "role": "Software Engineer · Yazılım Mühendisi",
+  "eyebrow": "Yazılım Mühendisliği · 2022 — 2026",
+  "location": "Türkiye",
+  "intro": "Karmaşık problemleri yalın çözümlere dönüştürüyorum. Backend geliştirme, SAP Commerce ve modern uygulama teknolojileriyle faydalı dijital deneyimler üretiyorum.",
+  "about": "Burdur Mehmet Akif Ersoy Üniversitesi Yazılım Mühendisliği eğitimi boyunca farklı teknolojilerle üretme ve gerçek dünya problemlerini çözme fırsatı buldum. Enoca’daki deneyimlerimde SAP Commerce (Hybris), Java ve Spring Boot ile çalıştım; kişisel ve akademik projelerimde ise mobil geliştirme ile makine öğrenmesini keşfettim.",
+  "facts": [
+    { "value": "2022—26", "label": "Yazılım Mühendisliği" },
+    { "value": "3", "label": "İş deneyimi" },
+    { "value": "11", "label": "Sertifika ve eğitim" }
+  ],
+  "contact": {
+    "phone": "+90 543 306 31 36",
+    "email": "eedanurkil@gmail.com",
+    "linkedin": "https://linkedin.com/in/edanur-kil-b91779255",
+    "github": "https://github.com/edanurkil"
+  },
+  "experience": [
+    {
+      "company": "T3 Foundation",
+      "role": "Instructor",
+      "period": "Haziran 2026 — Temmuz 2026",
+      "description": "Mentored middle school students on cyber security and mobile development courses, fostering technical skills and providing hands-on educational guidance."
+    },
+    {
+      "company": "Enoca",
+      "role": "Software Engineer Intern · Backend Developing",
+      "period": "Şubat 2026 — Mayıs 2026",
+      "description": "Developed and customized SAP Commerce (Hybris) modules, implementing custom CMS components and database architectures. Optimized backend performance through the creation of efficient Cronjobs and asynchronous business processes."
+    },
+    {
+      "company": "Enoca",
+      "role": "Software Engineer Intern",
+      "period": "Ağustos 2025 — Eylül 2025",
+      "description": "Developed and maintained microservices using Java and Spring Boot, gaining hands-on experience in foundational software architecture and modern system design."
+    }
+  ],
+  "projects": [
+    {
+      "number": "01",
+      "title": "NVIDIA Jetson ile duruş takibi ve analizi",
+      "context": "TÜBİTAK 2209-A",
+      "description": "NVIDIA Jetson üzerinde çalışan duruş takibi ve analiz projesi.",
+      "tags": ["Computer Vision", "NVIDIA Jetson", "TÜBİTAK"]
+    },
+    {
+      "number": "02",
+      "title": "Kurumsal e-ticaret uygulaması",
+      "context": "Enoca staj projesi",
+      "description": "SAP Commerce (Hybris) kullanarak kurumsal e-ticaret deneyimi için modül ve CMS bileşenleri geliştirme.",
+      "tags": ["SAP Commerce", "Hybris", "Backend"]
+    },
+    {
+      "number": "03",
+      "title": "Yolov8 ile sanat eseri sınıflandırma",
+      "context": "Lisans bitirme tezi",
+      "description": "Derin öğrenme tabanlı sanat eseri sınıflandırma üzerine lisans tezi.",
+      "tags": ["Deep Learning", "YOLOv8", "Computer Vision"]
+    },
+    {
+      "number": "04",
+      "title": "Wardrobe mobil uygulaması",
+      "context": "Kişisel proje",
+      "description": "Günlük kullanım için React Native ve FastAPI ile geliştirilen gardırop uygulaması.",
+      "tags": ["React Native", "FastAPI", "Mobile"]
+    }
+  ],
+  "education": [
+    {
+      "school": "Burdur Mehmet Akif Ersoy Üniversitesi",
+      "program": "Yazılım Mühendisliği",
+      "period": "Eylül 2022 — Haziran 2026"
+    },
+    {
+      "school": "Instituto Politécnico de Tomar",
+      "program": "Computer Engineering",
+      "period": "Eylül 2024 — Temmuz 2025"
+    },
+    {
+      "school": "Çanakkale Ayvacık Fen Lisesi",
+      "program": "Fen Bilimleri",
+      "period": "Eylül 2017 — Temmuz 2021"
+    }
+  ],
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "C++",
+    "Flutter",
+    "HTML/CSS",
+    "SAP Hybris",
+    "Web Application Security",
+    "Information Security",
+    "Logo Enterprise"
+  ],
+  "languages": [
+    { "name": "İngilizce", "level": "C1" },
+    { "name": "Portekizce", "level": "A2" },
+    { "name": "Almanca", "level": "A2" }
+  ],
+  "certificates": [
+    "AI Risk Governance",
+    "Enterprise Resource Planning (ERP) Systems",
+    "CCNAv7: Introduction to Networks",
+    "CCNAv7: Switching, Routing, and Wireless Essentials",
+    "CCNAv7: Enterprise Networking, Security, and Automation",
+    "AS 9100 / EN 9100 / JISQ 9100: Quality Management System Internal Auditor Requirements (Aviation, Space & Defense)",
+    "AS 9100: 2016 (Rev: D): Quality Management System",
+    "ATF 16949: 2016: Automotive Quality Management System",
+    "ISO 9001: 2015: Quality Management System",
+    "DFMEA: Design Failure Mode & Effects Analysis",
+    "Configuration Management for Aviation, Space & Defense"
+  ]
+}
