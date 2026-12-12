@@ -10,9 +10,13 @@ const PROJECT_ICONS = Object.freeze({
   default: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="4"/><path d="M15 18h18M15 25h18M15 32h10"/></svg>'
 });
 const siteError = document.querySelector("#site-error");
+const editorTrigger = document.querySelector("#edit-trigger");
 const editorDialog = document.querySelector("#editor-dialog");
 const editorContent = document.querySelector("#editor-content");
 const editorStatus = document.querySelector("#editor-status");
+if (["localhost", "127.0.0.1", "::1"].includes(window.location.hostname)) {
+  editorTrigger.hidden = false;
+}
 const revealObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
@@ -304,7 +308,7 @@ async function initialize() {
   } catch (error) {
     siteError.hidden = false;
     siteError.textContent = `Portfolyo yüklenemedi: ${error.message} Sayfayı yerel dosya olarak açmak yerine bir web sunucusuyla görüntüleyin.`;
-    document.querySelector("#edit-trigger").disabled = true;
+    editorTrigger.disabled = true;
   }
 }
 
