@@ -3,15 +3,14 @@
   "role": "Software Engineer · Yazılım Mühendisi",
   "eyebrow": "Yazılım Mühendisliği · 2022 — 2026",
   "location": "Türkiye",
-  "intro": "Karmaşık problemleri yalın çözümlere dönüştürüyorum. Backend geliştirme, SAP Commerce ve modern uygulama teknolojileriyle faydalı dijital deneyimler üretiyorum.",
-  "about": "Burdur Mehmet Akif Ersoy Üniversitesi Yazılım Mühendisliği eğitimi boyunca farklı teknolojilerle üretme ve gerçek dünya problemlerini çözme fırsatı buldum. Enoca’daki deneyimlerimde SAP Commerce (Hybris), Java ve Spring Boot ile çalıştım; kişisel ve akademik projelerimde ise mobil geliştirme ile makine öğrenmesini keşfettim.",
+  "intro": "Fikirleri araştırıp işe yarar çözümlere dönüştürmeyi seviyorum. Farklı alanlarda çalışmaya, yeni konular öğrenmeye ve birlikte üretmeye açığım.",
+  "about": "Yazılım mühendisliği mezunuyum. Eğitimim ve iş deneyimlerim boyunca farklı çalışma alanlarını tanıma ve farklı ekiplerle üretme fırsatı buldum. Yeni konular öğrenmeye, sorumluluk almaya ve değişen ihtiyaçlara uyum sağlamaya açığım. Bir fikri adım adım geliştirip işe yarar bir çözüme dönüştürme süreci beni motive ediyor.",
   "facts": [
     { "value": "2022—26", "label": "Yazılım Mühendisliği" },
-    { "value": "3", "label": "İş deneyimi" },
-    { "value": "11", "label": "Sertifika ve eğitim" }
+    { "value": "2024—25", "label": "Portekiz · Erasmus" },
+    { "value": "15", "label": "Sertifika ve eğitim" }
   ],
   "contact": {
-    "phone": "+90 543 306 31 36",
     "email": "eedanurkil@gmail.com",
     "linkedin": "https://linkedin.com/in/edanur-kil-b91779255",
     "github": "https://github.com/edanurkil"
@@ -21,60 +20,125 @@
       "company": "T3 Foundation",
       "role": "Instructor",
       "period": "Haziran 2026 — Temmuz 2026",
-      "description": "Mentored middle school students on cyber security and mobile development courses, fostering technical skills and providing hands-on educational guidance."
+      "description": "Mentored middle school students in cyber security and mobile development, providing hands-on technical guidance."
     },
     {
       "company": "Enoca",
       "role": "Software Engineer Intern · Backend Developing",
       "period": "Şubat 2026 — Mayıs 2026",
-      "description": "Developed and customized SAP Commerce (Hybris) modules, implementing custom CMS components and database architectures. Optimized backend performance through the creation of efficient Cronjobs and asynchronous business processes."
+      "description": "Developed and customized SAP Commerce (Hybris) modules in Java, including custom CMS components for storefronts and database structures. Improved backend performance with efficient Cronjobs and asynchronous processes; used Git and participated in code reviews."
     },
     {
       "company": "Enoca",
       "role": "Software Engineer Intern",
       "period": "Ağustos 2025 — Eylül 2025",
-      "description": "Developed and maintained microservices using Java and Spring Boot, gaining hands-on experience in foundational software architecture and modern system design."
+      "description": "Analyzed core business logic and system requirements for Java and Spring Boot microservices architectures as part of an engineering team."
     }
   ],
   "projects": [
     {
       "number": "01",
-      "title": "NVIDIA Jetson ile duruş takibi ve analizi",
-      "context": "TÜBİTAK 2209-A",
-      "description": "NVIDIA Jetson üzerinde çalışan duruş takibi ve analiz projesi.",
-      "tags": ["Computer Vision", "NVIDIA Jetson", "TÜBİTAK"]
+      "title": "Yada’s Ark — 5 aşamalı CTF",
+      "context": "Siber güvenlik · CTFd",
+      "description": "Docker Compose ile ayağa kalkan, adli bilişimden kriptografiye uzanan beş aşamalı bir CTF deneyimi tasarlandı.",
+      "tags": ["CTFd", "Docker Compose", "Siber Güvenlik"],
+      "icon": "shield",
+      "link": "https://github.com/edanurkil/yadas-ark-ctf"
     },
     {
       "number": "02",
-      "title": "Kurumsal e-ticaret uygulaması",
-      "context": "Enoca staj projesi",
-      "description": "SAP Commerce (Hybris) kullanarak kurumsal e-ticaret deneyimi için modül ve CMS bileşenleri geliştirme.",
-      "tags": ["SAP Commerce", "Hybris", "Backend"]
+      "title": "TaskFlow — görev yönetimi API’si",
+      "context": "Backend · Node.js, Express",
+      "description": "Görev, proje ve çalışanlar için CRUD, arama, filtreleme, raporlama ve sayfalama sunan REST API.",
+      "tags": ["Node.js", "Express", "REST API", "Tests"],
+      "image": "assets/projects/taskflow.png",
+      "imageAlt": "TaskFlow görev listesi API ekran görüntüsü",
+      "link": "https://github.com/edanurkil/taskflow-api"
     },
     {
       "number": "03",
-      "title": "Yolov8 ile sanat eseri sınıflandırma",
-      "context": "Lisans bitirme tezi",
-      "description": "Derin öğrenme tabanlı sanat eseri sınıflandırma üzerine lisans tezi.",
-      "tags": ["Deep Learning", "YOLOv8", "Computer Vision"]
+      "title": "Catch the Gems — 2D oyun",
+      "context": "Kişisel proje · Unity, C#",
+      "description": "Soyut sınıf ve alt sınıflar üzerine kurulu; puan, can ve yeniden başlatma arayüzü içeren bir 2D oyun.",
+      "icon": "game",
+      "tags": ["Unity", "C#", "Game Development"]
     },
     {
       "number": "04",
-      "title": "Wardrobe mobil uygulaması",
-      "context": "Kişisel proje",
-      "description": "Günlük kullanım için React Native ve FastAPI ile geliştirilen gardırop uygulaması.",
-      "tags": ["React Native", "FastAPI", "Mobile"]
+      "title": "Sarch — kişisel medya arşivi",
+      "context": "Web uygulaması · React",
+      "description": "Kitap, film ve dizileri notlar, puanlar ve kişisel listelerle takip etmek için Türkçe bir arşiv uygulaması.",
+      "tags": ["React", "TypeScript", "Local Storage"],
+      "image": "assets/projects/sarch.png",
+      "imageAlt": "Sarch kişisel arşiv koleksiyon ekranı",
+      "imageOrientation": "portrait",
+      "link": "https://github.com/edanurkil/Sarch"
+    },
+    {
+      "number": "05",
+      "title": "Sanat eserlerini derin öğrenmeyle sınıflandırma",
+      "context": "Lisans bitirme tezi",
+      "description": "Görüntü verileriyle sanat eserlerini sınıflandırmak için YOLOv8 tabanlı bir derin öğrenme modeli geliştirildi.",
+      "icon": "art",
+      "tags": ["Deep Learning", "YOLOv8", "Computer Vision"]
+    },
+    {
+      "number": "06",
+      "title": "NovaStore — e-ticaret veritabanı",
+      "context": "Veritabanı tasarımı · Microsoft SQL Server",
+      "description": "Kategori, ürün, müşteri ve sipariş ilişkilerini; örnek veriler, analiz sorguları, görünüm ve yedekleme adımıyla ele alan SQL projesi.",
+      "tags": ["T-SQL", "SQL Server", "Database Design"],
+      "image": "assets/projects/novastore.png",
+      "imageAlt": "NovaStore e-ticaret projesinin veritabanı ekran görüntüsü",
+      "link": "https://github.com/edanurkil/NovaStore"
+    },
+    {
+      "number": "07",
+      "title": "NVIDIA Jetson ile duruş takibi ve analizi",
+      "context": "TÜBİTAK 2209-A",
+      "description": "TÜBİTAK 2209-A desteğiyle NVIDIA Jetson üzerinde duruş takibi ve analizi sistemi geliştirildi.",
+      "icon": "motion",
+      "tags": ["Computer Vision", "NVIDIA Jetson", "TÜBİTAK"]
+    },
+    {
+      "number": "08",
+      "title": "Mini Katalog — mobil ürün kataloğu",
+      "context": "Mobil uygulama · Flutter",
+      "description": "JSON ürün verisiyle çalışan; arama, kategori filtresi, ürün detayı ve sepet akışına sahip mobil katalog.",
+      "tags": ["Flutter", "Dart", "Mobile"],
+      "image": "assets/projects/mini-katalog.png",
+      "imageAlt": "Flutter Mini Katalog ürün listeleme ekranı",
+      "imageOrientation": "portrait",
+      "link": "https://github.com/edanurkil/mini_katalog"
+    },
+    {
+      "number": "09",
+      "title": "Kişisel portfolyo sitesi",
+      "context": "Kişisel proje · HTML, CSS, JavaScript",
+      "description": "HTML, CSS ve JavaScript ile geliştirilen; deneyim, projeler ve yetkinlikleri bir araya getiren portfolyo.",
+      "icon": "code",
+      "tags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "number": "10",
+      "title": "Kombin — mobil gardırop",
+      "context": "Kişisel proje · Henüz yayımlanmadı",
+      "description": "Günlük kombin ve gardırop yönetimi için React Native ve FastAPI ile geliştirilen tam yığın mobil uygulama.",
+      "tags": ["React Native", "FastAPI", "REST API"],
+      "image": "assets/projects/kombin.jpg",
+      "imageAlt": "Kombin mobil gardırop uygulamasının açılış ekranı",
+      "imageOrientation": "portrait"
     }
   ],
   "education": [
     {
       "school": "Burdur Mehmet Akif Ersoy Üniversitesi",
-      "program": "Yazılım Mühendisliği",
+      "program": "Yazılım Mühendisliği · GPA: 3.00/4.00",
       "period": "Eylül 2022 — Haziran 2026"
     },
     {
       "school": "Instituto Politécnico de Tomar",
-      "program": "Computer Engineering",
+      "program": "Computer Engineering · Erasmus",
       "period": "Eylül 2024 — Temmuz 2025"
     },
     {
@@ -84,16 +148,35 @@
     }
   ],
   "skills": [
+    "Object-Oriented Programming",
+    "CTFd",
+    "Docker",
+    "Docker Compose",
     "Java",
-    "Spring Boot",
-    "Python",
+    "C#",
+    ".NET",
     "C++",
-    "Flutter",
+    "Python",
+    "TCP/IP",
+    "Networking",
     "HTML/CSS",
-    "SAP Hybris",
+    "Unity",
+    "Game Logic & UI",
+    "Spring Boot",
+    "SAP Commerce (Hybris)",
+    "Flutter",
+    "React",
+    "React Native",
+    "FastAPI",
+    "Tailwind CSS",
+    "YOLOv8",
+    "NVIDIA Jetson",
+    "Git",
+    "Code Review",
     "Web Application Security",
     "Information Security",
-    "Logo Enterprise"
+    "Claude",
+    "AI Coding Tools"
   ],
   "languages": [
     { "name": "İngilizce", "level": "C1" },
@@ -101,16 +184,20 @@
     { "name": "Almanca", "level": "A2" }
   ],
   "certificates": [
+    "CyberStart 2.0 — Advanced Level · IBM ile Kodluyoruz",
+    "C# .NET 101 — 30 saat · Pupilica",
     "AI Risk Governance",
+    "Level Up AI — Roketsan",
     "Enterprise Resource Planning (ERP) Systems",
+    "Erasmus Certificate",
     "CCNAv7: Introduction to Networks",
     "CCNAv7: Switching, Routing, and Wireless Essentials",
     "CCNAv7: Enterprise Networking, Security, and Automation",
-    "AS 9100 / EN 9100 / JISQ 9100: Quality Management System Internal Auditor Requirements (Aviation, Space & Defense)",
-    "AS 9100: 2016 (Rev: D): Quality Management System",
-    "ATF 16949: 2016: Automotive Quality Management System",
-    "ISO 9001: 2015: Quality Management System",
-    "DFMEA: Design Failure Mode & Effects Analysis",
-    "Configuration Management for Aviation, Space & Defense"
+    "AS 9100: Internal Auditor",
+    "AS 9100:2016 (Rev. D)",
+    "IATF 16949:2016",
+    "ISO 9001:2015",
+    "DFMEA",
+    "Configuration Management"
   ]
 }

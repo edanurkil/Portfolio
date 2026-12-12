@@ -1,61 +1,19 @@
 # Edanur Kıl — Kişisel Portfolyo
 
-Deneyim, projeler, eğitim, beceriler, diller ve sertifikaları bir araya getiren, mobil uyumlu, statik bir portfolyo sitesi.
+Edanur Kıl'ın deneyimlerini, projelerini ve eğitim yolculuğunu bir araya getiren kişisel portfolyo sitesi. Yazılım alanındaki çalışmaları, farklı ekip ve çalışma ortamlarından edindiği deneyimler ve güncel iş arayışı hakkında kısa bir genel bakış sunar.
 
-🔗 **Canlı site:** https://edanurkil.github.io/Portfolio/
+## Sitede
 
-## Tasarım
+- İş deneyimi ve eğitim geçmişi
+- Portekiz'deki Erasmus dönemi
+- Projeler, teknik beceriler, yapay zekâ araçları ve diller
+- Yetkinliklerden ayrı listelenen sertifikalar ve eğitimler
+- CV indirme ve iletişim bağlantıları
 
-İznik çinisi mavisi, Anadolu kilim tonları ve el çizimi nazar boncuğu desenlerinden esinlenen bir görsel tema kullanılmıştır. Google Fonts yüklenemezse site sistem yazı tipleriyle çalışmaya devam eder.
+Proje kartlarında ekran görüntüleri veya projeye uygun simgeler kullanılır. Erasmus fotoğrafları, görsellerin tek başına açılmadığı bir kolaj olarak gösterilir.
 
-## Teknolojiler
+## Tasarım ve yapı
 
-- HTML, CSS ve JavaScript (framework veya derleme adımı yok)
-- İçerik `portfolio-data.json` dosyasından okunur
-- Backend, veritabanı ve kullanıcı hesabı yoktur; tamamen statiktir
+Sayfa mobil uyumludur, cihazın açık/koyu tema tercihini izler ve bölümler arasında hafif kaydırma animasyonları kullanır. HTML, CSS ve JavaScript ile hazırlanmıştır; sayfa içeriği `portfolio-data.json` dosyasından, görseller ise `assets/` klasöründen yüklenir.
 
-## Proje yapısı
-
-```
-├── index.html            # Sayfa iskeleti
-├── styles.css            # Stiller
-├── app.js                # Sayfa mantığı ve içerik düzenleme paneli
-├── portfolio-data.json   # Sitenin varsayılan içeriği
-├── favicon.svg           # Site ikonu
-└── (CV PDF dosyası)      # İndirilebilir CV
-```
-
-## Yerelde çalıştırma
-
-`index.html` dosyasını doğrudan açmak yerine klasörü bir statik web sunucusu üzerinden yayınlayın (içerik `fetch` ile okunduğu için doğrudan açılışta çalışmayabilir).
-
-```bash
-python -m http.server 8000
-```
-
-Ardından tarayıcıda `http://localhost:8000` adresini açın. VS Code Live Server eklentisi de kullanılabilir.
-
-## İçeriği düzenleme
-
-1. Sayfanın sağ altındaki **Siteyi düzenle** düğmesiyle yönetim panelini açın.
-2. İçeriği düzenleyip **Değişiklikleri kaydet**'e basın. Değişiklikler yalnızca kullandığınız tarayıcıda saklanır ve ziyaretçiler arasında paylaşılmaz.
-3. Yedeklemek veya taşımak için JSON'u panelden içe/dışa aktarabilirsiniz.
-
-**Herkese açık sitede kalıcı güncelleme için:** panelden `portfolio-data.json` dosyasını dışa aktarın, projedeki aynı adlı dosyanın yerine koyun ve değişikliği GitHub'a gönderin. Site otomatik olarak güncellenir.
-
-## Yayına alma
-
-Özel bir derleme adımı gerekmez. Tüm dosyalar (`index.html`, `styles.css`, `app.js`, `portfolio-data.json`, `favicon.svg` ve CV PDF'i) herhangi bir statik barındırma hizmetine yüklenebilir.
-
-**GitHub Pages ile:**
-
-1. Repo ayarlarında **Settings → Pages** bölümüne gidin.
-2. Source olarak **Deploy from a branch**, branch olarak **main / (root)** seçin ve kaydedin.
-3. Birkaç dakika içinde site yukarıdaki adreste yayında olur.
-
-Netlify veya Cloudflare Pages de aynı şekilde kullanılabilir.
-
-## İletişim
-
-- LinkedIn: [edanur-kıl](https://www.linkedin.com/in/edanur-kıl-b91779255)
-- GitHub: [@edanurkil](https://github.com/edanurkil)
+**Canlı site:** https://edanurkil.github.io/Portfolio/
