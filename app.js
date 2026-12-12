@@ -16,6 +16,8 @@ const editorContent = document.querySelector("#editor-content");
 const editorStatus = document.querySelector("#editor-status");
 if (["localhost", "127.0.0.1", "::1"].includes(window.location.hostname)) {
   editorTrigger.hidden = false;
+} else {
+  editorTrigger.remove();
 }
 const revealObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
@@ -210,7 +212,7 @@ function applyContent(data, persist) {
   }
 }
 
-document.querySelector("#edit-trigger").addEventListener("click", openEditor);
+editorTrigger.addEventListener("click", openEditor);
 
 document.querySelector("#save-content").addEventListener("click", () => {
   try {
